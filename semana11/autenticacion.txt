@@ -1,0 +1,6 @@
+Qué es el login: Es el proceso de autenticación que permite identificar y verificar la identidad de un usuario antes de darle acceso a las funciones, datos y paneles personalizados de una aplicación.
+
+Por qué proteger rutas: Se deben restringir ciertas secciones porque contienen información privada, registros internos o acciones administrativas críticas que, por seguridad, no deben estar disponibles para todo el mundo.
+
+Qué información no exponer: Bajo ninguna circunstancia se deben mostrar públicamente datos sensibles como contraseñas, tokens, claves de API, documentos de identidad ni datos de contacto personales (teléfonos o direcciones
+

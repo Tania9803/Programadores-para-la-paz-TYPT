@@ -1,0 +1,27 @@
+entidad 1 reporte 
+
+Campos principales:
+  - id_reporte (Número único para identificarlo)
+  - titulo (Nombre corto del problema o iniciativa)
+  - descripcion (Explicación detallada de lo que sucede)
+  - sector (Lugar o zona del territorio afectada)
+  - fecha_creacion (Día y hora en que se guardó el reporte)
+Propósito de la información:
+  Permite registrar y organizar las incidencias, necesidades o proyectos 
+  del territorio, sirviendo como la base de datos principal para que 
+  la comunidad conozca qué temas requieren atención urgente.
+
+entidad 2 accion comunitaria 
+
+Campos principales:
+  - id_accion (Número único para identificarla)
+  - id_reporte_asociado (Para saber a qué reporte responde esta acción)
+  - descripcion_tarea (Qué trabajo o asamblea se va a realizar)
+  - fecha_programada (Día en que se llevará a cabo la actividad)
+  - estado (Indica si está: "Pendiente", "En proceso" o "Terminado")
+
+* Propósito de la información:
+  Sirve para hacer un seguimiento real a las soluciones colectivas. 
+  Permite coordinar los esfuerzos del equipo de trabajo y registrar 
+  cómo se va resolviendo cada una de las necesidades de la comunidad
+

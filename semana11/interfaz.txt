@@ -1,0 +1,30 @@
+DESCRIPCIÓN DE LA INTERFAZ DE LA PLATAFORMA COMUNITARIA
+========================================================================
+
+Esta plataforma contará con una interfaz limpia, sencilla y accesible, 
+diseñada especialmente para el uso comunitario. Su prioridad es facilitar 
+la participación sin comprometer la privacidad ni exponer datos sensibles 
+de los usuarios.
+
+Estructura de la Interfaz:
+
+1. Sección de Creación (Formulario para crear una causa):
+   - Un espacio intuitivo donde cualquier miembro de la comunidad puede 
+     registrar una nueva iniciativa o necesidad.
+   - Campos incluidos: Título de la causa, Descripción clara de la propuesta 
+     y Fecha de publicación.
+
+2. Espacio de Visualización (Vista de causas disponibles):
+   - Una lista centralizada y ordenada de forma cronológica donde se muestran 
+     todas las causas comunitarias activas y disponibles para lectura.
+
+3. Sistema de Respaldos (Botón para apoyar y Contador de apoyos):
+   - Cada causa expuesta en la lista incluirá un "Botón de Apoyo" directo.
+   - Al lado del botón, un "Contador de Apoyos" numérico mostrará en tiempo 
+     real cuántas personas se han sumado a la iniciativa.
+
+Seguridad y Privacidad:
+La interfaz mantendrá un diseño transparente y seguro; en ningún momento se 
+mostrará públicamente información privada de los usuarios, como contraseñas, 
+documentos de identidad, teléfonos, direcciones o tokens de acceso.
+

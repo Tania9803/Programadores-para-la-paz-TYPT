@@ -1,0 +1,6 @@
+Por qué una plataforma tecnológica que promueve participación ciudadana debe tener base de datos, autenticación de usuarios y protección de información?
+
+Una plataforma tecnológica de participación ciudadana necesita estos tres pilares para ser confiable, segura y útil para la comunidad.
+La base de datos funciona como la memoria, guardando y organizando de forma limpia todos los reportes y propuestas para que no se pierdan y los líderes puedan tomar decisiones reales.
+La autenticación asegura que quienes participan sean personas reales del territorio mediante un usuario y contraseña, evitando perfiles falsos o sabotajes
+protección de información actúa como un escudo de seguridad que blinda la identidad y los datos personales de los comuneros, garantizando que puedan alzar su voz y proponer ideas con total tranquilidad y sin temor a represalias.
